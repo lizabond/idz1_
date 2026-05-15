@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <meta charset="utf-8">
+
+    <title>Моніторинг погоди</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Моніторинг погоди</h1>
+
+        <input type="text" id="city" placeholder="Введіть місто">
+
+        <select id="frequency">
+
+            <option value="1000">1 секунда</option>
+
+            <option value="3000">3 секунди</option>
+
+            <option value="5000">5 секунд</option>
+
+        </select>
+
+        <button id="start">Почати</button>
+
+        <div class="weather">
+
+            <h2 id="cityName">Місто:</h2>
+
+            <p>
+                Температура:
+                <span id="temp">-</span> °C
+            </p>
+
+            <p>
+                Тиск:
+                <span id="pressure">-</span> мм
+            </p>
+
+            <p>
+                Вітер:
+                <span id="wind">-</span> м/с
+            </p>
+
+            <p>
+                Опади:
+                <span id="precipitation">-</span>
+            </p>
+
+        </div>
+
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+
+    <script src="https://code.jquery.com/jquery-1.11.1.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
